@@ -1,0 +1,32 @@
+import java.util.Scanner;
+
+class Circle {
+    final double pi = 3.14159;
+    double r;
+    double a;
+
+    public Circle(double r) {
+        this.r = r;
+    }
+
+    public void cal_area() {
+        a = pi * r * r;
+    }
+
+    public void display() {
+        System.out.printf("Area of circle with radius %.2f = %.4f%n", r, a);
+    }
+}
+
+public class Q10_CircleArea {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter radius of the circle: ");
+        double radius = sc.nextDouble();
+
+        Circle c = new Circle(radius);
+        c.cal_area();
+        c.display();
+        sc.close();
+    }
+}
